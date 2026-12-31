@@ -1,6 +1,6 @@
 module github.com/EnvCLI/EnvCLI
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/cidverse/cidverseutils v0.0.0-20230225155835-ba9f1da20381
@@ -23,7 +23,7 @@ require (
 	github.com/samber/slog-zerolog/v2 v2.7.3 // indirect
 	github.com/spf13/pflag v1.0.6 // indirect
 	golang.org/x/sys v0.33.0 // indirect
-	golang.org/x/text v0.26.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/check.v1 v1.0.0-20200227125254-8fa46927fb4f // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
